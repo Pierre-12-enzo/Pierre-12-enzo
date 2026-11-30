@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://github.com/Pierre-12-enzo">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=1082&text=Hello!%20I'm%20Dusenge%20Pierre%20Enzo!" alt="Hello! I&#39;m Dusenge Enzo!" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=1082&text=Hello!%20I%27m%20Dusenge%20Enzo!" alt="Hello! I'm Dusenge Enzo!" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=58a6ff&center=true&vCenter=true&width=360&height=44&lines=Software%20developer;Appointment%20Setter" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=58a6ff&center=true&vCenter=true&width=500&height=44&lines=Software+Developer;Video+Editor;Appointment+Setter" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
