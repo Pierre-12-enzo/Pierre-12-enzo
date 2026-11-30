@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Pierre-12-enzo">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=1082&text=Hello!%20I'm%20Dusenge%20Pierre%20Enzo!" alt="Hello! I&#39;m Dusenge Pierre Enzo!" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=1082&text=Hello!%20I'm%20Dusenge%20Pierre%20Enzo!" alt="Hello! I&#39;m Dusenge Enzo!" />
   </a>
 </p>
 
@@ -12,7 +12,7 @@
 
 I'm a software developer with a background in Laravel and currently building with the MERN stack (MongoDB, Express, React, Node). Alongside development, I run two side quests: appointment setting (helping businesses book qualified conversations) and video editing (turning raw footage into content that actually gets watched). I like work that combines logic with communication—whether that's writing clean backend and frontend code or helping a client close a deal.
 
-🌱 &nbsp;I'm currently learning **Python, Three.js, and the PERN stack (PostgreSQL, Express, React, Node)—expanding beyond MERN into new tools and stronger relational data skills.**
+🌱 &nbsp;I'm currently learning **Python, Three.js, and the PERN stack (PostgreSQL, Express, React, Node)—expanding beyond MERN into new tools and stronger relational data skills.
 🤔 &nbsp;I'm looking for help with **AI development**—mentorship, guidance, or collaboration on beginner-friendly AI projects. If you work in AI and are open to pointing a motivated developer in the right direction, I'd love to connect.
 
 ### 🛠️ Tech Stack
