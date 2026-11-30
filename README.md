@@ -12,8 +12,8 @@
 
 I'm a software developer with a background in Laravel and currently building with the MERN stack (MongoDB, Express, React, Node). Alongside development, I run two side quests: appointment setting (helping businesses book qualified conversations) and video editing (turning raw footage into content that actually gets watched). I like work that combines logic with communication—whether that's writing clean backend and frontend code or helping a client close a deal.
 
-🌱 &nbsp;I'm currently learning **Python, Three.js, and the PERN stack (PostgreSQL, Express, React, Node)—expanding beyond MERN into new tools and stronger relational data skills.
-🤔 &nbsp;I'm looking for help with **AI development**—mentorship, guidance, or collaboration on beginner-friendly AI projects. If you work in AI and are open to pointing a motivated developer in the right direction, I'd love to connect.
+🌱 I'm currently learning **Python, Three.js, and the PERN stack (PostgreSQL, Express, React, Node)—expanding beyond MERN into new tools and stronger relational data skills.**
+🤔 I'm looking for help with **AI development**—mentorship, guidance, or collaboration on beginner-friendly AI projects. If you work in AI and are open to pointing a motivated developer in the right direction, I'd love to connect.
 
 ### 🛠️ Tech Stack
 
